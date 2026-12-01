@@ -1,0 +1,17 @@
+Copied from omni-sensor-group4 on December 1, 2026.
+Suricata 7.0.10 is enabled and active. The service uses IDS mode
+(/usr/bin/suricata -D --af-packet). The drop rule is in local.rules and is
+used only while the IPS queue is running.
+
+HOME_NET: "[192.168.160.0/24]"
+af-packet interface: enp0s1
+af-packet interface: enp0s2
+default-rule-path: /var/lib/suricata/rules
+rule file: /etc/suricata/rules/local.rules
+
+The professor's guide uses 10.10.10.0/24 and VirtualBox interface names.
+This lab uses the addresses and names UTM assigned:
+  Sensor enp0s2  192.168.160.2/24
+  Client enp0s2  192.168.160.3/24
+  Sensor enp0s1  192.168.64.2/24
+  Client enp0s1  192.168.64.3/24

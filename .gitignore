@@ -1,0 +1,6 @@
+.DS_Store
+iso/
+installers/
+*.dmg
+*.iso
+*.utm

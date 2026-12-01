@@ -1,0 +1,11 @@
+Verified on omni-sensor-group4 after the IPS test was restored, December 1, 2026.
+
+Status: active
+Logging: on (medium)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+
+[ 1] 22/tcp   ALLOW IN  192.168.160.0/24   # SSH from clinic network only
+[ 2] 514/udp  ALLOW IN  192.168.160.0/24   # Syslog from clinic network
+
+A temporary allow used only during the IPS recovery test was deleted.
+The numbered status after that deletion showed only these two rules.
